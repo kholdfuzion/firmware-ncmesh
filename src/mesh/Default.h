@@ -30,7 +30,7 @@
 #define default_ringtone_nag_secs 60
 #endif
 
-#define default_mqtt_address "mqtt.meshtastic.org"
+#define default_mqtt_address "mqtt.ncmesh.net"
 #define default_mqtt_username "meshdev"
 #define default_mqtt_password "large4cats"
 #define default_mqtt_root "msh"
